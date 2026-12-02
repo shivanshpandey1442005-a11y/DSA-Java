@@ -21,6 +21,8 @@ This repository contains my solutions to LeetCode problems, along with explanati
 |---|---|---|---|---|
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Bit Manipulation (XOR) | O(n) | O(1) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Three Pointers | O(m+n) | O(1) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Binary Exponentiation | O(log n) | O(1) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Greedy |(n) | O(1) |
 
 ## Programming Language
 
