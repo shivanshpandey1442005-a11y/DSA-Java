@@ -1,35 +1,59 @@
-# DSA-Java
+# DSA in Java 🚀
 
-Welcome to my Data Structures and Algorithms journey using Java!
+This repository contains my Data Structures and Algorithms practice in Java, with solutions to problems from LeetCode.
 
-This repository contains my solutions to LeetCode problems, along with explanations, approaches, and time and space complexity analysis.
+I am maintaining this repository to improve my problem-solving skills, strengthen my understanding of DSA concepts, and prepare for software engineering internships and placements.
 
-## Topics Covered
+## 📚 Topics Covered
 
 - Arrays
-- Strings
 - Searching and Sorting
-- Recursion
-- Linked Lists
-- Stacks and Queues
-- Trees
-- Graphs
+- Binary Search
+- Greedy Algorithms
+- Binary Exponentiation
 
-## LeetCode Solutions
+## 💻 LeetCode Problems
 
-| # | Problem | Approach | Time Complexity | Space Complexity |
-|---|---|---|---|---|
-| 136 | [Single Number](https://leetcode.com/problems/single-number/) | Bit Manipulation (XOR) | O(n) | O(1) |
-| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Three Pointers | O(m+n) | O(1) |
-| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Binary Exponentiation | O(log n) | O(1) |
-| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Greedy |(n) | O(1) |
+| S.No. | Problem No. | Problem Name | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|---|
+| 1 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Bit Manipulation (XOR) | O(n) | O(1) |
+| 2 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Three Pointers | O(m+n) | O(1) |
+| 3 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Binary Exponentiation | O(log n) | O(1) |
+| 4 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Greedy | O(n) | O(1) |
+| 5 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Kadane's Algorithm | O(n) | O(1) |
 
-## Programming Language
+## 📂 Repository Structure
 
-Java
+```text
+DSA-Java/
+│
+├── Arrays/
+│   ├── SingleNumber.java
+│   ├── MergeSortedArray.java
+│   ├── PowXN.java
+│   ├── BestTimeToBuyAndSellStock.java
+│   └── KadanesAlgorithm.java
+│
+└── README.md
+```
 
-## My Goal
+## 🛠️ Language Used
 
-To improve my problem-solving skills, strengthen my understanding of DSA concepts, and prepare for software engineering interviews.
+- Java
 
-I will keep updating this repository as I solve more problems.
+## 🎯 Goal
+
+- Solve DSA problems consistently.
+- Understand different approaches and optimize solutions.
+- Improve time and space complexity.
+- Prepare for coding interviews and technical placements.
+
+## 📈 Progress
+
+**Total Problems Solved: 5**
+
+I will continue updating this repository as I solve more problems.
+
+---
+
+⭐ Learning, Practicing, and Improving Every Day!
