@@ -1,18 +1,24 @@
-# DSA-Java 🚀
+# DSA-Java
 
-A collection of Data Structures and Algorithms problems solved using **Java**, primarily from LeetCode. This repository tracks my problem-solving journey, algorithmic thinking, and progress in DSA.
+A collection of Data Structures and Algorithms problems solved using **Java**, primarily from LeetCode.
 
-## 📌 Problems Solved
+This repository documents my DSA preparation journey, including problem solutions, approaches, and time and space complexity.
 
-| S.No. | Problem No. | Problem Name | Approach | Time Complexity | Space Complexity |
+## 📚 Problems Solved
+
+| S.No. | LeetCode | Problem Name | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|---|
-| 1 | 136 | Single Number | Bit Manipulation (XOR) | O(n) | O(1) |
-| 2 | 88 | Merge Sorted Array | Three Pointers | O(m + n) | O(1) |
+| 1 | 136 | Single Number | XOR | O(n) | O(1) |
+| 2 | 88 | Merge Sorted Array | Three Pointers | O(m+n) | O(1) |
 | 3 | 50 | Pow(x, n) | Binary Exponentiation | O(log n) | O(1) |
-| 4 | 121 | Best Time to Buy and Sell Stock | Greedy Algorithm | O(n) | O(1) |
+| 4 | 121 | Best Time to Buy and Sell Stock | Greedy | O(n) | O(1) |
 | 5 | 53 | Maximum Subarray | Kadane's Algorithm | O(n) | O(1) |
-| 6 | 75 | Sort Colors | Dutch National Flag Algorithm | O(n) | O(1) |
-| 7 | 169 | Majority Element | Boyer-Moore Voting Algorithm | O(n) | O(1) |
+| 6 | 75 | Sort Colors | Dutch National Flag | O(n) | O(1) |
+| 7 | 169 | Majority Element | Boyer-Moore Voting | O(n) | O(1) |
+| 8 | 11 | Container With Most Water | Two Pointers | O(n) | O(1) |
+| 9 | 15 | 3Sum | Sorting + Two Pointers | O(n²) | O(1)* |
+
+*For 3Sum, O(1) is auxiliary space excluding the output list and implementation-dependent sorting overhead.*
 
 ## 📂 Repository Structure
 
@@ -24,27 +30,29 @@ DSA-Java/
 │   ├── MergeSortedArray.java
 │   ├── PowXN.java
 │   ├── BestTimeToBuyAndSellStock.java
-│   ├── KadanesAlgorithm.java
+│   ├── MaximumSubarray.java
 │   ├── SortColors.java
-│   └── MajorityElement.java
+│   ├── MajorityElement.java
+│   ├── ContainerWithMostWater.java
+│   └── ThreeSum.java
 │
 └── README.md
 ```
 
-## 🛠️ Language & Platform
+## 🎯 Goals
 
-- **Language:** Java
-- **Platform:** LeetCode
-- **IDE:** Visual Studio Code
-- **Version Control:** Git & GitHub
-
-## 🎯 Goal
-
-- Strengthen problem-solving and algorithmic thinking.
-- Practice DSA consistently using Java.
-- Understand different approaches and optimize solutions.
+- Strengthen problem-solving skills.
+- Master important DSA patterns.
+- Improve Java programming proficiency.
 - Prepare for technical interviews and software engineering internships.
+- Maintain consistency in daily problem-solving.
 
----
+## 🛠️ Language Used
 
-*Consistent practice. Continuous improvement. One problem at a time.*
+- Java
+
+## 📈 Progress
+
+**Total Problems Solved: 9**
+
+Continuously updating this repository as I progress through my DSA preparation.
