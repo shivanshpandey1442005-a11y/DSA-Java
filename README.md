@@ -1,12 +1,25 @@
-# DSA in Java 🚀
+# DSA-Java 🚀
 
-This repository contains my Data Structures and Algorithms practice using Java. I am solving problems on LeetCode to strengthen my problem-solving skills and prepare for technical interviews.
+A collection of Data Structures and Algorithms problems solved using **Java**. This repository documents my DSA preparation journey, with a focus on problem-solving, optimized approaches, and understanding important coding patterns.
 
-## 📌 Problems Solved
+## 📚 Topics Covered
 
-| S.No. | LeetCode Problem | Problem Name | Approach | Time Complexity | Space Complexity |
+- Arrays
+- Two Pointers
+- Binary Search
+- Greedy Algorithms
+- Bit Manipulation
+- Kadane's Algorithm
+- Dutch National Flag Algorithm
+- Boyer-Moore Voting Algorithm
+- Prefix and Suffix Products
+- Matrix Manipulation
+
+## 🧩 LeetCode Problems
+
+| S.No. | Problem No. | Problem Name | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|---|
-| 1 | 136 | Single Number | XOR | O(n) | O(1) |
+| 1 | 136 | Single Number | Bit Manipulation (XOR) | O(n) | O(1) |
 | 2 | 88 | Merge Sorted Array | Three Pointers | O(m+n) | O(1) |
 | 3 | 50 | Pow(x, n) | Binary Exponentiation | O(log n) | O(1) |
 | 4 | 121 | Best Time to Buy and Sell Stock | Greedy | O(n) | O(1) |
@@ -16,29 +29,51 @@ This repository contains my Data Structures and Algorithms practice using Java. 
 | 8 | 11 | Container With Most Water | Two Pointers | O(n) | O(1) |
 | 9 | 15 | 3Sum | Sorting + Two Pointers | O(n²) | O(1)* |
 | 10 | 73 | Set Matrix Zeroes | In-place Marking | O(m × n) | O(1) |
-| 11 | 74 | Search a 2D Matrix | Binary Search on Flattened Matrix | O(log(m × n)) | O(1) |
+| 11 | 74 | Search a 2D Matrix | Binary Search | O(log(m × n)) | O(1) |
+| 12 | 31 | Next Permutation | Greedy + Two Pointers | O(n) | O(1) |
+| 13 | 238 | Product of Array Except Self | Prefix + Suffix Products | O(n) | O(1)* |
 
-*For 3Sum, O(1) auxiliary space excludes the output list and considers the sorting implementation's space separately.
+*Space complexity excludes the output array. For 3Sum, O(1) auxiliary space assumes the sorting implementation uses constant auxiliary space.*
 
-## 🛠️ Language and Tools
+## 📂 Repository Structure
 
-- **Language:** Java
-- **IDE:** Visual Studio Code
-- **Platform:** LeetCode
-- **Version Control:** Git and GitHub
+```text
+DSA-Java/
+│
+├── Arrays/
+│   ├── SingleNumber.java
+│   ├── MergeSortedArray.java
+│   ├── PowXN.java
+│   ├── BestTimeToBuyAndSellStock.java
+│   ├── KadanesAlgorithm.java
+│   ├── SortColors.java
+│   ├── MajorityElement.java
+│   ├── ContainerWithMostWater.java
+│   ├── ThreeSum.java
+│   ├── SetMatrixZeroes.java
+│   ├── SearchA2DMatrix.java
+│   ├── NextPermutation.java
+│   └── ProductOfArrayExceptSelf.java
+│
+└── README.md
+```
 
-## 🎯 Goals
+## 💻 Language Used
 
-- Strengthen Data Structures and Algorithms fundamentals.
-- Improve problem-solving and logical thinking.
-- Practise optimal approaches and complexity analysis.
-- Maintain consistency through regular coding practice.
-- Prepare for technical interviews and software engineering internships.
+- Java
+
+## 🎯 Goal
+
+- Strengthen problem-solving skills.
+- Understand important DSA patterns and algorithms.
+- Improve time and space complexity optimization.
+- Prepare for coding interviews and technical assessments.
 
 ## 📈 Progress
 
-- **Total Problems Solved:** 11
-- **Programming Language:** Java
-- **Platform:** LeetCode
+**Total Problems Solved: 13**
 
-I will continue updating this repository as I solve more problems.
+Continuously adding new problems and improving solutions as I progress in my DSA journey.
+
+---
+⭐ Consistency is the key to mastering DSA!
