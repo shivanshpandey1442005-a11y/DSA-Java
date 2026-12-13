@@ -1,12 +1,8 @@
 # DSA in Java 🚀
 
-Welcome to my **Data Structures and Algorithms (DSA) repository**, where I regularly upload my LeetCode problem solutions using Java.
+Welcome to my **DSA-Java repository**, where I regularly upload my solutions to Data Structures and Algorithms problems from LeetCode.
 
-This repository documents my problem-solving journey, covering different DSA concepts, approaches, and their time and space complexities.
-
-My goal is to strengthen problem-solving skills, improve algorithmic thinking, and prepare for technical interviews.
-
----
+This repository documents my problem-solving journey using Java, focusing on efficient algorithms, optimized approaches, and understanding time and space complexity.
 
 ## 🛠️ Languages & Tools
 
@@ -27,6 +23,7 @@ DSA-Java/
 │   ├── ContainerWithMostWater.java
 │   ├── FindDuplicateNumber.java
 │   ├── KadaneAlgorithm.java
+│   ├── LargestRectangleInHistogram.java
 │   ├── LongestSubstring.java
 │   ├── MajorityElement.java
 │   ├── MergeIntervals.java
@@ -38,6 +35,7 @@ DSA-Java/
 │   ├── SearchA2DMatrix.java
 │   ├── SetMatrixZeroes.java
 │   ├── SingleNumber.java
+│   ├── SlidingWindowMaximum.java
 │   ├── SortColors.java
 │   ├── SpiralMatrix.java
 │   ├── SubarraySumEqualsK.java
@@ -81,24 +79,31 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 3 | Longest Substring Without Repeating Characters | Sliding Window + HashSet | O(n) | O(min(n, character set)) |
+| 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
 
-### 4. Bit Manipulation
+### 4. Stack & Monotonic Stack
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 84 | Largest Rectangle in Histogram | Monotonic Stack | O(n) | O(n) |
+
+### 5. Sorting & Array Manipulation
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 75 | Sort Colors | Dutch National Flag Algorithm | O(n) | O(1) |
+
+### 6. Bit Manipulation
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 136 | Single Number | XOR | O(n) | O(1) |
 
-### 5. Binary Exponentiation
+### 7. Binary Exponentiation
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 50 | Pow(x, n) | Binary Exponentiation | O(log n) | O(1) |
-
-### 6. Sorting & Array Manipulation
-
-| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
-|---|---|---|---|---|
-| 75 | Sort Colors | Dutch National Flag Algorithm | O(n) | O(1) |
 
 ---
 
@@ -107,6 +112,8 @@ DSA-Java/
 - Arrays
 - Two Pointers
 - Sliding Window
+- Monotonic Stack
+- Monotonic Deque
 - Binary Search
 - Sorting
 - Greedy Algorithms
@@ -130,9 +137,10 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 20 |
-| Language | Java |
-| Main Practice Platform | LeetCode |
+| Total Problems Solved | 22 |
+| Programming Language | Java |
+| Practice Platform | LeetCode |
+| Repository Folder | Arrays |
 
 ---
 
@@ -151,8 +159,8 @@ DSA-Java/
 - All solutions are implemented in Java.
 - Each problem has its own separate `.java` file.
 - Problem numbers refer to LeetCode.
-- Time and space complexities are documented for each solution.
-- Solutions will be updated as I continue learning and solving new problems.
+- Each solution includes its problem name, approach, and complexity.
+- Solutions will be updated regularly as I continue learning.
 
 ---
 
