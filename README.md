@@ -31,6 +31,7 @@ DSA-Java/
 │   ├── NextPermutation.java
 │   ├── PowXN.java
 │   ├── ProductOfArrayExceptSelf.java
+│   ├── ReversePairs.java
 │   ├── Search2DMatrixII.java
 │   ├── SearchA2DMatrix.java
 │   ├── SetMatrixZeroes.java
@@ -40,7 +41,8 @@ DSA-Java/
 │   ├── SpiralMatrix.java
 │   ├── SubarraySumEqualsK.java
 │   ├── ThreeSum.java
-│   └── TrappingRainWater.java
+│   ├── TrappingRainWater.java
+│   └── ValidPalindrome.java
 │
 └── README.md
 ```
@@ -60,10 +62,9 @@ DSA-Java/
 | 56 | Merge Intervals | Sorting | O(n log n) | O(n) |
 | 88 | Merge Sorted Array | Two Pointers | O(m+n) | O(1) |
 | 121 | Best Time to Buy and Sell Stock | Greedy | O(n) | O(1) |
+| 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
 | 169 | Majority Element | Boyer-Moore Voting | O(n) | O(1) |
 | 238 | Product of Array Except Self | Prefix & Suffix Product | O(n) | O(1)* |
-| 287 | Find the Duplicate Number | Floyd's Cycle Detection | O(n) | O(1) |
-| 560 | Subarray Sum Equals K | Prefix Sum + HashMap | O(n) | O(n) |
 
 ### 2. Matrix Problems
 
@@ -87,23 +88,36 @@ DSA-Java/
 |---|---|---|---|---|
 | 84 | Largest Rectangle in Histogram | Monotonic Stack | O(n) | O(n) |
 
-### 5. Sorting & Array Manipulation
+### 5. Sorting & Merge Sort
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
+| 493 | Reverse Pairs | Modified Merge Sort | O(n log n) | O(n) |
 | 75 | Sort Colors | Dutch National Flag Algorithm | O(n) | O(1) |
 
-### 6. Bit Manipulation
+### 6. Hashing & Prefix Sum
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 560 | Subarray Sum Equals K | Prefix Sum + HashMap | O(n) | O(n) |
+
+### 7. Bit Manipulation
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 136 | Single Number | XOR | O(n) | O(1) |
 
-### 7. Binary Exponentiation
+### 8. Binary Exponentiation
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 50 | Pow(x, n) | Binary Exponentiation | O(log n) | O(1) |
+
+### 9. Cycle Detection
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 287 | Find the Duplicate Number | Floyd's Cycle Detection | O(n) | O(1) |
 
 ---
 
@@ -115,6 +129,7 @@ DSA-Java/
 - Monotonic Stack
 - Monotonic Deque
 - Binary Search
+- Merge Sort
 - Sorting
 - Greedy Algorithms
 - Prefix Sum
@@ -130,6 +145,7 @@ DSA-Java/
 - Dutch National Flag Algorithm
 - Staircase Search
 - In-place Algorithms
+- Palindrome Checking
 
 ---
 
@@ -137,10 +153,10 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 22 |
+| Total Problems Solved | 24 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
-| Repository Folder | Arrays |
+| Main Folder | Arrays |
 
 ---
 
@@ -165,3 +181,5 @@ DSA-Java/
 ---
 
 ⭐ **This repository represents my continuous journey of learning and mastering Data Structures and Algorithms using Java.**
+
+*Note: Space complexity marked with `*` excludes the returned output and refers to auxiliary space.*
