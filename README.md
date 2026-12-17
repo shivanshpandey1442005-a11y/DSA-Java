@@ -39,9 +39,11 @@ DSA-Java/
 │   ├── SlidingWindowMaximum.java
 │   ├── SortColors.java
 │   ├── SpiralMatrix.java
+│   ├── StringCompression.java
 │   ├── SubarraySumEqualsK.java
 │   ├── ThreeSum.java
 │   ├── TrappingRainWater.java
+│   ├── ValidAnagram.java
 │   └── ValidPalindrome.java
 │
 └── README.md
@@ -59,6 +61,7 @@ DSA-Java/
 | 15 | 3Sum | Sorting + Two Pointers | O(n²) | O(1)* |
 | 31 | Next Permutation | Two Pointers | O(n) | O(1) |
 | 42 | Trapping Rain Water | Two Pointers | O(n) | O(1) |
+| 53 | Maximum Subarray | Kadane's Algorithm | O(n) | O(1) |
 | 56 | Merge Intervals | Sorting | O(n log n) | O(n) |
 | 88 | Merge Sorted Array | Two Pointers | O(m+n) | O(1) |
 | 121 | Best Time to Buy and Sell Stock | Greedy | O(n) | O(1) |
@@ -80,7 +83,10 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 3 | Longest Substring Without Repeating Characters | Sliding Window + HashSet | O(n) | O(min(n, character set)) |
+| 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
 | 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
+| 242 | Valid Anagram | Character Frequency Array | O(n) | O(1) |
+| 443 | String Compression | Two Pointers (Read & Write) | O(n) | O(1) |
 
 ### 4. Stack & Monotonic Stack
 
@@ -92,8 +98,8 @@ DSA-Java/
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
-| 493 | Reverse Pairs | Modified Merge Sort | O(n log n) | O(n) |
 | 75 | Sort Colors | Dutch National Flag Algorithm | O(n) | O(1) |
+| 493 | Reverse Pairs | Modified Merge Sort | O(n log n) | O(n) |
 
 ### 6. Hashing & Prefix Sum
 
@@ -135,6 +141,9 @@ DSA-Java/
 - Prefix Sum
 - HashMap
 - HashSet
+- Character Frequency Array
+- String Manipulation
+- In-place Array Modification
 - Matrix Traversal
 - Matrix Manipulation
 - Bit Manipulation
@@ -143,8 +152,8 @@ DSA-Java/
 - Floyd's Cycle Detection Algorithm
 - Binary Exponentiation
 - Dutch National Flag Algorithm
+- Kadane's Algorithm
 - Staircase Search
-- In-place Algorithms
 - Palindrome Checking
 
 ---
@@ -153,7 +162,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 24 |
+| Total Problems Solved | 26 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Arrays |
@@ -182,4 +191,4 @@ DSA-Java/
 
 ⭐ **This repository represents my continuous journey of learning and mastering Data Structures and Algorithms using Java.**
 
-*Note: Space complexity marked with `*` excludes the returned output and refers to auxiliary space.*
+*Note: Space complexity marked with `*` excludes the returned output. Auxiliary space conventions may exclude implementation-specific sorting or output storage.*
