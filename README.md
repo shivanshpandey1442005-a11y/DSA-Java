@@ -31,7 +31,9 @@ DSA-Java/
 │   ├── NextPermutation.java
 │   ├── PowXN.java
 │   ├── ProductOfArrayExceptSelf.java
+│   ├── RemoveAllOccurrencesOfSubstring.java
 │   ├── ReversePairs.java
+│   ├── ReverseWordsInString.java
 │   ├── Search2DMatrixII.java
 │   ├── SearchA2DMatrix.java
 │   ├── SetMatrixZeroes.java
@@ -84,6 +86,8 @@ DSA-Java/
 |---|---|---|---|---|
 | 3 | Longest Substring Without Repeating Characters | Sliding Window + HashSet | O(n) | O(min(n, character set)) |
 | 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
+| 151 | Reverse Words in a String | Split + Reverse | O(n) | O(n) |
+| 1910 | Remove All Occurrences of a Substring | StringBuilder (Stack Technique) | O(n × m) | O(n) |
 | 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
 | 242 | Valid Anagram | Character Frequency Array | O(n) | O(1) |
 | 443 | String Compression | Two Pointers (Read & Write) | O(n) | O(1) |
@@ -143,6 +147,7 @@ DSA-Java/
 - HashSet
 - Character Frequency Array
 - String Manipulation
+- StringBuilder
 - In-place Array Modification
 - Matrix Traversal
 - Matrix Manipulation
@@ -155,6 +160,7 @@ DSA-Java/
 - Kadane's Algorithm
 - Staircase Search
 - Palindrome Checking
+- Stack Technique
 
 ---
 
@@ -162,7 +168,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 26 |
+| Total Problems Solved | 28 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Arrays |
@@ -191,4 +197,4 @@ DSA-Java/
 
 ⭐ **This repository represents my continuous journey of learning and mastering Data Structures and Algorithms using Java.**
 
-*Note: Space complexity marked with `*` excludes the returned output. Auxiliary space conventions may exclude implementation-specific sorting or output storage.*
+*Note: Space complexity marked with `*` excludes returned output. Auxiliary space conventions may exclude output storage and implementation-specific sorting space.*
