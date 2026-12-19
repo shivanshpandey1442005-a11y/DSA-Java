@@ -18,10 +18,11 @@ This repository documents my problem-solving journey using Java, focusing on eff
 ```text
 DSA-Java/
 │
-├── Arrays/
+├── Problems/
 │   ├── BestTimeToBuyAndSellStock.java
 │   ├── ContainerWithMostWater.java
 │   ├── FindDuplicateNumber.java
+│   ├── GroupAnagrams.java
 │   ├── KadaneAlgorithm.java
 │   ├── LargestRectangleInHistogram.java
 │   ├── LongestSubstring.java
@@ -29,6 +30,7 @@ DSA-Java/
 │   ├── MergeIntervals.java
 │   ├── MergeSortedArray.java
 │   ├── NextPermutation.java
+│   ├── PermutationInString.java
 │   ├── PowXN.java
 │   ├── ProductOfArrayExceptSelf.java
 │   ├── RemoveAllOccurrencesOfSubstring.java
@@ -87,6 +89,7 @@ DSA-Java/
 | 3 | Longest Substring Without Repeating Characters | Sliding Window + HashSet | O(n) | O(min(n, character set)) |
 | 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
 | 151 | Reverse Words in a String | Split + Reverse | O(n) | O(n) |
+| 567 | Permutation in String | Sliding Window + Frequency Array | O(n + m) | O(1) |
 | 1910 | Remove All Occurrences of a Substring | StringBuilder (Stack Technique) | O(n × m) | O(n) |
 | 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
 | 242 | Valid Anagram | Character Frequency Array | O(n) | O(1) |
@@ -111,19 +114,25 @@ DSA-Java/
 |---|---|---|---|---|
 | 560 | Subarray Sum Equals K | Prefix Sum + HashMap | O(n) | O(n) |
 
-### 7. Bit Manipulation
+### 7. Hashing & Anagrams
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 49 | Group Anagrams | HashMap + Sorting | O(n × k log k) | O(n × k) |
+
+### 8. Bit Manipulation
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 136 | Single Number | XOR | O(n) | O(1) |
 
-### 8. Binary Exponentiation
+### 9. Binary Exponentiation
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 50 | Pow(x, n) | Binary Exponentiation | O(log n) | O(1) |
 
-### 9. Cycle Detection
+### 10. Cycle Detection
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
@@ -146,6 +155,7 @@ DSA-Java/
 - HashMap
 - HashSet
 - Character Frequency Array
+- Anagrams
 - String Manipulation
 - StringBuilder
 - In-place Array Modification
@@ -168,10 +178,10 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 28 |
+| Total Problems Solved | 30 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
-| Main Folder | Arrays |
+| Main Folder | Problems |
 
 ---
 
