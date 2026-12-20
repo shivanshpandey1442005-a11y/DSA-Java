@@ -25,10 +25,12 @@ DSA-Java/
 │   ├── GroupAnagrams.java
 │   ├── KadaneAlgorithm.java
 │   ├── LargestRectangleInHistogram.java
+│   ├── LongestCommonPrefix.java
 │   ├── LongestSubstring.java
 │   ├── MajorityElement.java
 │   ├── MergeIntervals.java
 │   ├── MergeSortedArray.java
+│   ├── MinimumWindowSubstring.java
 │   ├── NextPermutation.java
 │   ├── PermutationInString.java
 │   ├── PowXN.java
@@ -87,9 +89,11 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 3 | Longest Substring Without Repeating Characters | Sliding Window + HashSet | O(n) | O(min(n, character set)) |
+| 14 | Longest Common Prefix | Vertical Scanning | O(n × m) | O(1) |
 | 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
 | 151 | Reverse Words in a String | Split + Reverse | O(n) | O(n) |
 | 567 | Permutation in String | Sliding Window + Frequency Array | O(n + m) | O(1) |
+| 76 | Minimum Window Substring | Sliding Window + Frequency Array | O(n + m) | O(1) |
 | 1910 | Remove All Occurrences of a Substring | StringBuilder (Stack Technique) | O(n × m) | O(n) |
 | 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
 | 242 | Valid Anagram | Character Frequency Array | O(n) | O(1) |
@@ -145,6 +149,7 @@ DSA-Java/
 - Arrays
 - Two Pointers
 - Sliding Window
+- Variable Size Sliding Window
 - Monotonic Stack
 - Monotonic Deque
 - Binary Search
@@ -156,6 +161,7 @@ DSA-Java/
 - HashSet
 - Character Frequency Array
 - Anagrams
+- Vertical Scanning
 - String Manipulation
 - StringBuilder
 - In-place Array Modification
@@ -178,7 +184,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 30 |
+| Total Problems Solved | 32 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
