@@ -26,6 +26,7 @@ DSA-Java/
 │   ├── KadaneAlgorithm.java
 │   ├── LargestRectangleInHistogram.java
 │   ├── LongestCommonPrefix.java
+│   ├── LongestHappyPrefix.java
 │   ├── LongestSubstring.java
 │   ├── MajorityElement.java
 │   ├── MergeIntervals.java
@@ -94,6 +95,7 @@ DSA-Java/
 | 151 | Reverse Words in a String | Split + Reverse | O(n) | O(n) |
 | 567 | Permutation in String | Sliding Window + Frequency Array | O(n + m) | O(1) |
 | 76 | Minimum Window Substring | Sliding Window + Frequency Array | O(n + m) | O(1) |
+| 1392 | Longest Happy Prefix | KMP + LPS Array | O(n) | O(n) |
 | 1910 | Remove All Occurrences of a Substring | StringBuilder (Stack Technique) | O(n × m) | O(n) |
 | 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
 | 242 | Valid Anagram | Character Frequency Array | O(n) | O(1) |
@@ -162,6 +164,8 @@ DSA-Java/
 - Character Frequency Array
 - Anagrams
 - Vertical Scanning
+- KMP Algorithm
+- LPS (Longest Prefix Suffix) Array
 - String Manipulation
 - StringBuilder
 - In-place Array Modification
@@ -184,7 +188,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 32 |
+| Total Problems Solved | 33 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
