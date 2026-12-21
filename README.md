@@ -27,6 +27,7 @@ DSA-Java/
 │   ├── LargestRectangleInHistogram.java
 │   ├── LongestCommonPrefix.java
 │   ├── LongestHappyPrefix.java
+│   ├── LongestPalindromicSubstring.java
 │   ├── LongestSubstring.java
 │   ├── MajorityElement.java
 │   ├── MergeIntervals.java
@@ -37,6 +38,7 @@ DSA-Java/
 │   ├── PowXN.java
 │   ├── ProductOfArrayExceptSelf.java
 │   ├── RemoveAllOccurrencesOfSubstring.java
+│   ├── ReverseInteger.java
 │   ├── ReversePairs.java
 │   ├── ReverseWordsInString.java
 │   ├── Search2DMatrixII.java
@@ -90,6 +92,7 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 3 | Longest Substring Without Repeating Characters | Sliding Window + HashSet | O(n) | O(min(n, character set)) |
+| 5 | Longest Palindromic Substring | Expand Around Center | O(n²) | O(1) |
 | 14 | Longest Common Prefix | Vertical Scanning | O(n × m) | O(1) |
 | 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
 | 151 | Reverse Words in a String | Split + Reverse | O(n) | O(n) |
@@ -144,6 +147,12 @@ DSA-Java/
 |---|---|---|---|---|
 | 287 | Find the Duplicate Number | Floyd's Cycle Detection | O(n) | O(1) |
 
+### 11. Mathematical Algorithms
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 7 | Reverse Integer | Digit Extraction + Overflow Checking | O(log₁₀ n) | O(1) |
+
 ---
 
 ## 🧠 DSA Concepts Covered
@@ -166,6 +175,7 @@ DSA-Java/
 - Vertical Scanning
 - KMP Algorithm
 - LPS (Longest Prefix Suffix) Array
+- Expand Around Center
 - String Manipulation
 - StringBuilder
 - In-place Array Modification
@@ -180,6 +190,8 @@ DSA-Java/
 - Kadane's Algorithm
 - Staircase Search
 - Palindrome Checking
+- Integer Overflow Handling
+- Digit Extraction
 - Stack Technique
 
 ---
@@ -188,7 +200,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 33 |
+| Total Problems Solved | 35 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
