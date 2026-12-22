@@ -34,6 +34,7 @@ DSA-Java/
 │   ├── MergeSortedArray.java
 │   ├── MinimumWindowSubstring.java
 │   ├── NextPermutation.java
+│   ├── PeakIndexInMountainArray.java
 │   ├── PermutationInString.java
 │   ├── PowXN.java
 │   ├── ProductOfArrayExceptSelf.java
@@ -43,6 +44,7 @@ DSA-Java/
 │   ├── ReverseWordsInString.java
 │   ├── Search2DMatrixII.java
 │   ├── SearchA2DMatrix.java
+│   ├── SearchInRotatedSortedArray.java
 │   ├── SetMatrixZeroes.java
 │   ├── SingleNumber.java
 │   ├── SlidingWindowMaximum.java
@@ -153,6 +155,13 @@ DSA-Java/
 |---|---|---|---|---|
 | 7 | Reverse Integer | Digit Extraction + Overflow Checking | O(log₁₀ n) | O(1) |
 
+### 12. Binary Search
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 33 | Search in Rotated Sorted Array | Modified Binary Search | O(log n) | O(1) |
+| 852 | Peak Index in a Mountain Array | Binary Search | O(log n) | O(1) |
+
 ---
 
 ## 🧠 DSA Concepts Covered
@@ -164,6 +173,8 @@ DSA-Java/
 - Monotonic Stack
 - Monotonic Deque
 - Binary Search
+- Modified Binary Search
+- Search in Rotated Arrays
 - Merge Sort
 - Sorting
 - Greedy Algorithms
@@ -193,6 +204,7 @@ DSA-Java/
 - Integer Overflow Handling
 - Digit Extraction
 - Stack Technique
+- Mountain Array Search
 
 ---
 
@@ -200,7 +212,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 35 |
+| Total Problems Solved | 37 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
