@@ -33,6 +33,7 @@ DSA-Java/
 │   ├── MergeIntervals.java
 │   ├── MergeSortedArray.java
 │   ├── MinimumWindowSubstring.java
+│   ├── MinimizedMaximumOfProductsDistributedToAnyStore.java
 │   ├── NextPermutation.java
 │   ├── PeakIndexInMountainArray.java
 │   ├── PermutationInString.java
@@ -46,6 +47,7 @@ DSA-Java/
 │   ├── SearchA2DMatrix.java
 │   ├── SearchInRotatedSortedArray.java
 │   ├── SetMatrixZeroes.java
+│   ├── SingleElementInSortedArray.java
 │   ├── SingleNumber.java
 │   ├── SlidingWindowMaximum.java
 │   ├── SortColors.java
@@ -76,7 +78,6 @@ DSA-Java/
 | 56 | Merge Intervals | Sorting | O(n log n) | O(n) |
 | 88 | Merge Sorted Array | Two Pointers | O(m+n) | O(1) |
 | 121 | Best Time to Buy and Sell Stock | Greedy | O(n) | O(1) |
-| 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
 | 169 | Majority Element | Boyer-Moore Voting | O(n) | O(1) |
 | 238 | Product of Array Except Self | Prefix & Suffix Product | O(n) | O(1)* |
 
@@ -161,6 +162,8 @@ DSA-Java/
 |---|---|---|---|---|
 | 33 | Search in Rotated Sorted Array | Modified Binary Search | O(log n) | O(1) |
 | 852 | Peak Index in a Mountain Array | Binary Search | O(log n) | O(1) |
+| 540 | Single Element in a Sorted Array | Modified Binary Search | O(log n) | O(1) |
+| 2064 | Minimized Maximum of Products Distributed to Any Store | Binary Search on Answer + Greedy | O(m log M) | O(1) |
 
 ---
 
@@ -173,6 +176,7 @@ DSA-Java/
 - Monotonic Stack
 - Monotonic Deque
 - Binary Search
+- Binary Search on Answer
 - Modified Binary Search
 - Search in Rotated Arrays
 - Merge Sort
@@ -205,6 +209,8 @@ DSA-Java/
 - Digit Extraction
 - Stack Technique
 - Mountain Array Search
+- Pair-Based Binary Search
+- Greedy Distribution
 
 ---
 
@@ -212,7 +218,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 37 |
+| Total Problems Solved | 39 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
