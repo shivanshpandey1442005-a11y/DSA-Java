@@ -31,9 +31,10 @@ DSA-Java/
 │   ├── LongestSubstring.java
 │   ├── MajorityElement.java
 │   ├── MergeIntervals.java
+│   ├── MergeKSortedLists.java
 │   ├── MergeSortedArray.java
-│   ├── MinimumWindowSubstring.java
 │   ├── MinimizedMaximumOfProductsDistributedToAnyStore.java
+│   ├── MinimumWindowSubstring.java
 │   ├── NextPermutation.java
 │   ├── PeakIndexInMountainArray.java
 │   ├── PermutationInString.java
@@ -54,6 +55,7 @@ DSA-Java/
 │   ├── SpiralMatrix.java
 │   ├── StringCompression.java
 │   ├── SubarraySumEqualsK.java
+│   ├── SubstringWithConcatenationOfAllWords.java
 │   ├── ThreeSum.java
 │   ├── TrappingRainWater.java
 │   ├── ValidAnagram.java
@@ -106,6 +108,7 @@ DSA-Java/
 | 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
 | 242 | Valid Anagram | Character Frequency Array | O(n) | O(1) |
 | 443 | String Compression | Two Pointers (Read & Write) | O(n) | O(1) |
+| 30 | Substring with Concatenation of All Words | Sliding Window + HashMap | O(n × L) | O(k × L) |
 
 ### 4. Stack & Monotonic Stack
 
@@ -165,6 +168,12 @@ DSA-Java/
 | 540 | Single Element in a Sorted Array | Modified Binary Search | O(log n) | O(1) |
 | 2064 | Minimized Maximum of Products Distributed to Any Store | Binary Search on Answer + Greedy | O(m log M) | O(1) |
 
+### 13. Linked Lists & Priority Queue
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 23 | Merge k Sorted Lists | Priority Queue + Min Heap | O(N log k) | O(k) |
+
 ---
 
 ## 🧠 DSA Concepts Covered
@@ -173,6 +182,7 @@ DSA-Java/
 - Two Pointers
 - Sliding Window
 - Variable Size Sliding Window
+- Fixed Size Sliding Window
 - Monotonic Stack
 - Monotonic Deque
 - Binary Search
@@ -211,6 +221,11 @@ DSA-Java/
 - Mountain Array Search
 - Pair-Based Binary Search
 - Greedy Distribution
+- Linked List
+- Priority Queue
+- Min Heap
+- K-Way Merge
+- Frequency Mapping
 
 ---
 
@@ -218,7 +233,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 39 |
+| Total Problems Solved | 41 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
