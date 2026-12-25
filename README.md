@@ -30,6 +30,7 @@ DSA-Java/
 │   ├── LongestPalindromicSubstring.java
 │   ├── LongestSubstring.java
 │   ├── MajorityElement.java
+│   ├── MedianOfTwoSortedArrays.java
 │   ├── MergeIntervals.java
 │   ├── MergeKSortedLists.java
 │   ├── MergeSortedArray.java
@@ -44,6 +45,7 @@ DSA-Java/
 │   ├── ReverseInteger.java
 │   ├── ReversePairs.java
 │   ├── ReverseWordsInString.java
+│   ├── RomanToInteger.java
 │   ├── Search2DMatrixII.java
 │   ├── SearchA2DMatrix.java
 │   ├── SearchInRotatedSortedArray.java
@@ -158,14 +160,16 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 7 | Reverse Integer | Digit Extraction + Overflow Checking | O(log₁₀ n) | O(1) |
+| 13 | Roman to Integer | Greedy + Right-to-Left Traversal | O(n) | O(1) |
 
 ### 12. Binary Search
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
+| 4 | Median of Two Sorted Arrays | Binary Search on Partition | O(log(min(m,n))) | O(1) |
 | 33 | Search in Rotated Sorted Array | Modified Binary Search | O(log n) | O(1) |
-| 852 | Peak Index in a Mountain Array | Binary Search | O(log n) | O(1) |
 | 540 | Single Element in a Sorted Array | Modified Binary Search | O(log n) | O(1) |
+| 852 | Peak Index in a Mountain Array | Binary Search | O(log n) | O(1) |
 | 2064 | Minimized Maximum of Products Distributed to Any Store | Binary Search on Answer + Greedy | O(m log M) | O(1) |
 
 ### 13. Linked Lists & Priority Queue
@@ -187,6 +191,7 @@ DSA-Java/
 - Monotonic Deque
 - Binary Search
 - Binary Search on Answer
+- Binary Search on Partition
 - Modified Binary Search
 - Search in Rotated Arrays
 - Merge Sort
@@ -226,6 +231,8 @@ DSA-Java/
 - Min Heap
 - K-Way Merge
 - Frequency Mapping
+- Roman Numeral Conversion
+- Binary Search Partitioning
 
 ---
 
@@ -233,7 +240,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 41 |
+| Total Problems Solved | 43 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
