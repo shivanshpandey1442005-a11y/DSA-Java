@@ -36,7 +36,9 @@ DSA-Java/
 │   ├── MergeSortedArray.java
 │   ├── MinimizedMaximumOfProductsDistributedToAnyStore.java
 │   ├── MinimumWindowSubstring.java
+│   ├── NQueens.java
 │   ├── NextPermutation.java
+│   ├── PalindromePartitioning.java
 │   ├── PeakIndexInMountainArray.java
 │   ├── PermutationInString.java
 │   ├── PowXN.java
@@ -178,6 +180,13 @@ DSA-Java/
 |---|---|---|---|---|
 | 23 | Merge k Sorted Lists | Priority Queue + Min Heap | O(N log k) | O(k) |
 
+### 14. Backtracking & Recursion
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 51 | N-Queens | Backtracking + Diagonal Tracking | O(n × n!) | O(n²)* |
+| 131 | Palindrome Partitioning | Backtracking + Dynamic Programming | O(n² × 2ⁿ) | O(n²)* |
+
 ---
 
 ## 🧠 DSA Concepts Covered
@@ -233,6 +242,12 @@ DSA-Java/
 - Frequency Mapping
 - Roman Numeral Conversion
 - Binary Search Partitioning
+- Backtracking
+- Recursion
+- Constraint Satisfaction
+- Diagonal Tracking
+- Palindrome Partitioning
+- Dynamic Programming
 
 ---
 
@@ -240,7 +255,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 43 |
+| Total Problems Solved | 45 |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
