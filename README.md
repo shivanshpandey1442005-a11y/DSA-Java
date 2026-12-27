@@ -20,6 +20,8 @@ DSA-Java/
 │
 ├── Problems/
 │   ├── BestTimeToBuyAndSellStock.java
+│   ├── CombinationSum.java
+│   ├── CombinationSumII.java
 │   ├── ContainerWithMostWater.java
 │   ├── FindDuplicateNumber.java
 │   ├── GroupAnagrams.java
@@ -184,6 +186,8 @@ DSA-Java/
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
+| 39 | Combination Sum | Backtracking + Recursion | Exponential (output-dependent) | O(target / minCandidate)* |
+| 40 | Combination Sum II | Backtracking + Sorting + Duplicate Handling | O(2ⁿ × n) | O(n)* |
 | 51 | N-Queens | Backtracking + Diagonal Tracking | O(n × n!) | O(n²)* |
 | 131 | Palindrome Partitioning | Backtracking + Dynamic Programming | O(n² × 2ⁿ) | O(n²)* |
 
@@ -244,10 +248,17 @@ DSA-Java/
 - Binary Search Partitioning
 - Backtracking
 - Recursion
+- Decision Tree Exploration
 - Constraint Satisfaction
 - Diagonal Tracking
 - Palindrome Partitioning
 - Dynamic Programming
+- Combination Sum
+- Combination Sum II
+- Reusable Elements in Backtracking
+- Duplicate Handling in Backtracking
+- Pruning
+- Recursion Tree
 
 ---
 
@@ -255,7 +266,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 45 |
+| Total Problems Solved | **47** |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
