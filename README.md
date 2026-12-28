@@ -57,8 +57,10 @@ DSA-Java/
 │   ├── SingleElementInSortedArray.java
 │   ├── SingleNumber.java
 │   ├── SlidingWindowMaximum.java
+│   ├── SortAnArray.java
 │   ├── SortColors.java
 │   ├── SpiralMatrix.java
+│   ├── SudokuSolver.java
 │   ├── StringCompression.java
 │   ├── SubarraySumEqualsK.java
 │   ├── SubstringWithConcatenationOfAllWords.java
@@ -127,6 +129,7 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 75 | Sort Colors | Dutch National Flag Algorithm | O(n) | O(1) |
+| 912 | Sort an Array | Heap Sort | O(n log n) | O(1) |
 | 493 | Reverse Pairs | Modified Merge Sort | O(n log n) | O(n) |
 
 ### 6. Hashing & Prefix Sum
@@ -188,6 +191,7 @@ DSA-Java/
 |---|---|---|---|---|
 | 39 | Combination Sum | Backtracking + Recursion | Exponential (output-dependent) | O(target / minCandidate)* |
 | 40 | Combination Sum II | Backtracking + Sorting + Duplicate Handling | O(2ⁿ × n) | O(n)* |
+| 37 | Sudoku Solver | Backtracking + Bitmasking + MRV | O(9^E) worst case | O(E) |
 | 51 | N-Queens | Backtracking + Diagonal Tracking | O(n × n!) | O(n²)* |
 | 131 | Palindrome Partitioning | Backtracking + Dynamic Programming | O(n² × 2ⁿ) | O(n²)* |
 
@@ -259,6 +263,12 @@ DSA-Java/
 - Duplicate Handling in Backtracking
 - Pruning
 - Recursion Tree
+- Heap Sort
+- Max Heap
+- Heapify
+- Sudoku
+- Bitmasking
+- Minimum Remaining Values (MRV)
 
 ---
 
@@ -266,7 +276,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | **47** |
+| Total Problems Solved | **49** |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
