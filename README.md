@@ -20,6 +20,7 @@ DSA-Java/
 │
 ├── Problems/
 │   ├── BestTimeToBuyAndSellStock.java
+│   ├── CheckKnightTourConfiguration.java
 │   ├── CombinationSum.java
 │   ├── CombinationSumII.java
 │   ├── ContainerWithMostWater.java
@@ -60,6 +61,7 @@ DSA-Java/
 │   ├── SortAnArray.java
 │   ├── SortColors.java
 │   ├── SpiralMatrix.java
+│   ├── SubsetsII.java
 │   ├── SudokuSolver.java
 │   ├── StringCompression.java
 │   ├── SubarraySumEqualsK.java
@@ -191,9 +193,16 @@ DSA-Java/
 |---|---|---|---|---|
 | 39 | Combination Sum | Backtracking + Recursion | Exponential (output-dependent) | O(target / minCandidate)* |
 | 40 | Combination Sum II | Backtracking + Sorting + Duplicate Handling | O(2ⁿ × n) | O(n)* |
-| 37 | Sudoku Solver | Backtracking + Bitmasking + MRV | O(9^E) worst case | O(E) |
 | 51 | N-Queens | Backtracking + Diagonal Tracking | O(n × n!) | O(n²)* |
+| 90 | Subsets II | Sorting + Backtracking + Duplicate Handling | O(n × 2ⁿ) | O(n)* |
 | 131 | Palindrome Partitioning | Backtracking + Dynamic Programming | O(n² × 2ⁿ) | O(n²)* |
+| 37 | Sudoku Solver | Backtracking + Bitmasking + MRV | O(9^E) worst case | O(E) |
+
+### 15. Matrix Validation & Simulation
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 2596 | Check Knight Tour Configuration | Coordinate Mapping + Simulation | O(n²) | O(n²) |
 
 ---
 
@@ -228,6 +237,8 @@ DSA-Java/
 - In-place Array Modification
 - Matrix Traversal
 - Matrix Manipulation
+- Matrix Simulation
+- Coordinate Mapping
 - Bit Manipulation
 - XOR
 - Boyer-Moore Voting Algorithm
@@ -261,6 +272,8 @@ DSA-Java/
 - Combination Sum II
 - Reusable Elements in Backtracking
 - Duplicate Handling in Backtracking
+- Subset Generation
+- Subsets II
 - Pruning
 - Recursion Tree
 - Heap Sort
@@ -269,6 +282,9 @@ DSA-Java/
 - Sudoku
 - Bitmasking
 - Minimum Remaining Values (MRV)
+- Knight Tour Validation
+- Chessboard Simulation
+- Valid Move Checking
 
 ---
 
@@ -276,7 +292,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | **49** |
+| Total Problems Solved | **51** |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
