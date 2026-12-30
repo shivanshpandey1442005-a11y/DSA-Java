@@ -20,10 +20,12 @@ DSA-Java/
 │
 ├── Problems/
 │   ├── BestTimeToBuyAndSellStock.java
+│   ├── BestTimeToBuyAndSellStockIII.java
 │   ├── CheckKnightTourConfiguration.java
 │   ├── CombinationSum.java
 │   ├── CombinationSumII.java
 │   ├── ContainerWithMostWater.java
+│   ├── CountTheNumberOfInversions.java
 │   ├── FindDuplicateNumber.java
 │   ├── GroupAnagrams.java
 │   ├── KadaneAlgorithm.java
@@ -61,11 +63,11 @@ DSA-Java/
 │   ├── SortAnArray.java
 │   ├── SortColors.java
 │   ├── SpiralMatrix.java
+│   ├── SubarraySumEqualsK.java
 │   ├── SubsetsII.java
+│   ├── SubstringWithConcatenationOfAllWords.java
 │   ├── SudokuSolver.java
 │   ├── StringCompression.java
-│   ├── SubarraySumEqualsK.java
-│   ├── SubstringWithConcatenationOfAllWords.java
 │   ├── ThreeSum.java
 │   ├── TrappingRainWater.java
 │   ├── ValidAnagram.java
@@ -90,6 +92,7 @@ DSA-Java/
 | 56 | Merge Intervals | Sorting | O(n log n) | O(n) |
 | 88 | Merge Sorted Array | Two Pointers | O(m+n) | O(1) |
 | 121 | Best Time to Buy and Sell Stock | Greedy | O(n) | O(1) |
+| 123 | Best Time to Buy and Sell Stock III | Dynamic Programming | O(n) | O(1) |
 | 169 | Majority Element | Boyer-Moore Voting | O(n) | O(1) |
 | 238 | Product of Array Except Self | Prefix & Suffix Product | O(n) | O(1)* |
 
@@ -109,16 +112,16 @@ DSA-Java/
 | 3 | Longest Substring Without Repeating Characters | Sliding Window + HashSet | O(n) | O(min(n, character set)) |
 | 5 | Longest Palindromic Substring | Expand Around Center | O(n²) | O(1) |
 | 14 | Longest Common Prefix | Vertical Scanning | O(n × m) | O(1) |
+| 30 | Substring with Concatenation of All Words | Sliding Window + HashMap | O(n × L) | O(k × L) |
+| 76 | Minimum Window Substring | Sliding Window + Frequency Array | O(n+m) | O(1) |
 | 125 | Valid Palindrome | Two Pointers | O(n) | O(1) |
 | 151 | Reverse Words in a String | Split + Reverse | O(n) | O(n) |
-| 567 | Permutation in String | Sliding Window + Frequency Array | O(n + m) | O(1) |
-| 76 | Minimum Window Substring | Sliding Window + Frequency Array | O(n + m) | O(1) |
-| 1392 | Longest Happy Prefix | KMP + LPS Array | O(n) | O(n) |
-| 1910 | Remove All Occurrences of a Substring | StringBuilder (Stack Technique) | O(n × m) | O(n) |
 | 239 | Sliding Window Maximum | Monotonic Deque | O(n) | O(k) |
 | 242 | Valid Anagram | Character Frequency Array | O(n) | O(1) |
 | 443 | String Compression | Two Pointers (Read & Write) | O(n) | O(1) |
-| 30 | Substring with Concatenation of All Words | Sliding Window + HashMap | O(n × L) | O(k × L) |
+| 567 | Permutation in String | Sliding Window + Frequency Array | O(n+m) | O(1) |
+| 1392 | Longest Happy Prefix | KMP + LPS Array | O(n) | O(n) |
+| 1910 | Remove All Occurrences of a Substring | StringBuilder (Stack Technique) | O(n × m) | O(n) |
 
 ### 4. Stack & Monotonic Stack
 
@@ -131,8 +134,8 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 75 | Sort Colors | Dutch National Flag Algorithm | O(n) | O(1) |
-| 912 | Sort an Array | Heap Sort | O(n log n) | O(1) |
 | 493 | Reverse Pairs | Modified Merge Sort | O(n log n) | O(n) |
+| 912 | Sort an Array | Comparison-Based Sorting | O(n log n) | Depends on implementation |
 
 ### 6. Hashing & Prefix Sum
 
@@ -191,12 +194,12 @@ DSA-Java/
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
-| 39 | Combination Sum | Backtracking + Recursion | Exponential (output-dependent) | O(target / minCandidate)* |
-| 40 | Combination Sum II | Backtracking + Sorting + Duplicate Handling | O(2ⁿ × n) | O(n)* |
+| 37 | Sudoku Solver | Backtracking + Constraint Checking | O(9^E) worst case | O(E) |
+| 39 | Combination Sum | Backtracking + Recursion | Exponential (output-dependent) | O(target/minCandidate) |
+| 40 | Combination Sum II | Backtracking + Sorting + Duplicate Handling | O(2ⁿ × n) | O(n) |
 | 51 | N-Queens | Backtracking + Diagonal Tracking | O(n × n!) | O(n²)* |
 | 90 | Subsets II | Sorting + Backtracking + Duplicate Handling | O(n × 2ⁿ) | O(n)* |
-| 131 | Palindrome Partitioning | Backtracking + Dynamic Programming | O(n² × 2ⁿ) | O(n²)* |
-| 37 | Sudoku Solver | Backtracking + Bitmasking + MRV | O(9^E) worst case | O(E) |
+| 131 | Palindrome Partitioning | Backtracking + Palindrome Checking | O(n² × 2ⁿ) | O(n²)* |
 
 ### 15. Matrix Validation & Simulation
 
@@ -204,84 +207,101 @@ DSA-Java/
 |---|---|---|---|---|
 | 2596 | Check Knight Tour Configuration | Coordinate Mapping + Simulation | O(n²) | O(n²) |
 
+### 16. Dynamic Programming & Combinatorics
+
+| LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|
+| 3193 | Count the Number of Inversions | Dynamic Programming + Prefix Sum Optimization | O(n³) | O(n²) |
+
 ---
 
 ## 🧠 DSA Concepts Covered
 
+### Arrays & Searching
 - Arrays
 - Two Pointers
-- Sliding Window
-- Variable Size Sliding Window
-- Fixed Size Sliding Window
-- Monotonic Stack
-- Monotonic Deque
+- Sorting
 - Binary Search
 - Binary Search on Answer
 - Binary Search on Partition
 - Modified Binary Search
 - Search in Rotated Arrays
-- Merge Sort
-- Sorting
-- Greedy Algorithms
-- Prefix Sum
-- HashMap
-- HashSet
+- Mountain Array Search
+- Matrix Traversal
+- Matrix Manipulation
+- Staircase Search
+- In-place Array Modification
+
+### Sliding Window & Strings
+- Sliding Window
+- Fixed Size Sliding Window
+- Variable Size Sliding Window
+- String Manipulation
+- StringBuilder
 - Character Frequency Array
 - Anagrams
 - Vertical Scanning
 - KMP Algorithm
-- LPS (Longest Prefix Suffix) Array
+- LPS Array
 - Expand Around Center
-- String Manipulation
-- StringBuilder
-- In-place Array Modification
-- Matrix Traversal
-- Matrix Manipulation
-- Matrix Simulation
-- Coordinate Mapping
+- Palindrome Checking
+- Monotonic Deque
+
+### Hashing & Prefix Sum
+- HashMap
+- HashSet
+- Prefix Sum
+- Frequency Mapping
+- Subarray Sum
+
+### Sorting & Stack
+- Merge Sort
+- Dutch National Flag Algorithm
+- Monotonic Stack
+- Monotonic Deque
+- Comparison-Based Sorting
+
+### Mathematical & Bit Manipulation
 - Bit Manipulation
 - XOR
-- Boyer-Moore Voting Algorithm
-- Floyd's Cycle Detection Algorithm
 - Binary Exponentiation
-- Dutch National Flag Algorithm
-- Kadane's Algorithm
-- Staircase Search
-- Palindrome Checking
+- Roman Numeral Conversion
 - Integer Overflow Handling
 - Digit Extraction
-- Stack Technique
-- Mountain Array Search
-- Pair-Based Binary Search
-- Greedy Distribution
+- Floyd's Cycle Detection
+- Boyer-Moore Voting Algorithm
+- Kadane's Algorithm
+
+### Linked Lists & Heaps
 - Linked List
 - Priority Queue
 - Min Heap
 - K-Way Merge
-- Frequency Mapping
-- Roman Numeral Conversion
-- Binary Search Partitioning
+
+### Backtracking & Recursion
 - Backtracking
 - Recursion
-- Decision Tree Exploration
 - Constraint Satisfaction
+- Decision Tree Exploration
 - Diagonal Tracking
-- Palindrome Partitioning
-- Dynamic Programming
 - Combination Sum
 - Combination Sum II
-- Reusable Elements in Backtracking
-- Duplicate Handling in Backtracking
 - Subset Generation
-- Subsets II
+- Duplicate Handling
+- Palindrome Partitioning
+- Sudoku Solving
 - Pruning
 - Recursion Tree
-- Heap Sort
-- Max Heap
-- Heapify
-- Sudoku
-- Bitmasking
-- Minimum Remaining Values (MRV)
+
+### Dynamic Programming
+- State-Based Dynamic Programming
+- Stock Buy/Sell DP
+- Inversion Counting
+- Prefix Sum Optimization
+- Combinatorics
+
+### Graph & Simulation Concepts
+- Coordinate Mapping
 - Knight Tour Validation
 - Chessboard Simulation
 - Valid Move Checking
@@ -292,7 +312,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | **51** |
+| Total Problems Solved | **53** |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
@@ -305,7 +325,9 @@ DSA-Java/
 - Solve problems across different difficulty levels.
 - Improve time and space complexity optimization.
 - Develop strong problem-solving skills.
+- Master important DSA patterns.
 - Prepare for technical interviews and coding assessments.
+- Maintain consistency in problem-solving and GitHub contributions.
 
 ---
 
@@ -315,7 +337,8 @@ DSA-Java/
 - Each problem has its own separate `.java` file.
 - Problem numbers refer to LeetCode.
 - Each solution includes its problem name, approach, and complexity.
-- Solutions will be updated regularly as I continue learning.
+- Solutions are regularly updated as I continue learning.
+- The repository covers multiple DSA patterns and problem-solving techniques.
 
 ---
 
