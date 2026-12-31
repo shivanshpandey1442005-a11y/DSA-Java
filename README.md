@@ -27,6 +27,7 @@ DSA-Java/
 │   ├── ContainerWithMostWater.java
 │   ├── CountTheNumberOfInversions.java
 │   ├── FindDuplicateNumber.java
+│   ├── FourSum.java
 │   ├── GroupAnagrams.java
 │   ├── KadaneAlgorithm.java
 │   ├── LargestRectangleInHistogram.java
@@ -69,6 +70,7 @@ DSA-Java/
 │   ├── SudokuSolver.java
 │   ├── StringCompression.java
 │   ├── ThreeSum.java
+│   ├── ThreeSumClosest.java
 │   ├── TrappingRainWater.java
 │   ├── ValidAnagram.java
 │   └── ValidPalindrome.java
@@ -86,6 +88,8 @@ DSA-Java/
 |---|---|---|---|---|
 | 11 | Container With Most Water | Two Pointers | O(n) | O(1) |
 | 15 | 3Sum | Sorting + Two Pointers | O(n²) | O(1)* |
+| 16 | 3Sum Closest | Sorting + Two Pointers | O(n²) | O(1)* |
+| 18 | 4Sum | Sorting + Two Pointers | O(n³) | O(1)* |
 | 31 | Next Permutation | Two Pointers | O(n) | O(1) |
 | 42 | Trapping Rain Water | Two Pointers | O(n) | O(1) |
 | 53 | Maximum Subarray | Kadane's Algorithm | O(n) | O(1) |
@@ -231,6 +235,12 @@ DSA-Java/
 - Matrix Manipulation
 - Staircase Search
 - In-place Array Modification
+- Three Sum
+- Three Sum Closest
+- Four Sum
+- K-Sum Problems
+- Pair-Based Searching
+- Duplicate Handling
 
 ### Sliding Window & Strings
 - Sliding Window
@@ -312,7 +322,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | **53** |
+| Total Problems Solved | **55** |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
