@@ -40,6 +40,7 @@ DSA-Java/
 │   ├── MergeIntervals.java
 │   ├── MergeKSortedLists.java
 │   ├── MergeSortedArray.java
+│   ├── MiddleOfTheLinkedList.java
 │   ├── MinimizedMaximumOfProductsDistributedToAnyStore.java
 │   ├── MinimumWindowSubstring.java
 │   ├── NQueens.java
@@ -51,6 +52,7 @@ DSA-Java/
 │   ├── ProductOfArrayExceptSelf.java
 │   ├── RemoveAllOccurrencesOfSubstring.java
 │   ├── ReverseInteger.java
+│   ├── ReverseLinkedList.java
 │   ├── ReversePairs.java
 │   ├── ReverseWordsInString.java
 │   ├── RomanToInteger.java
@@ -193,6 +195,8 @@ DSA-Java/
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
 | 23 | Merge k Sorted Lists | Priority Queue + Min Heap | O(N log k) | O(k) |
+| 206 | Reverse Linked List | Iterative Reversal + Pointer Manipulation | O(n) | O(1) |
+| 876 | Middle of the Linked List | Slow & Fast Pointers | O(n) | O(1) |
 
 ### 14. Backtracking & Recursion
 
@@ -284,6 +288,12 @@ DSA-Java/
 
 ### Linked Lists & Heaps
 - Linked List
+- Linked List Reversal
+- Slow and Fast Pointers
+- Pointer Manipulation
+- In-place Pointer Manipulation
+- Linked List Traversal
+- Middle Node Detection
 - Priority Queue
 - Min Heap
 - K-Way Merge
@@ -322,7 +332,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | **55** |
+| Total Problems Solved | **57** |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
