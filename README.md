@@ -31,6 +31,8 @@ DSA-Java/
 │   ├── GroupAnagrams.java
 │   ├── KadaneAlgorithm.java
 │   ├── LargestRectangleInHistogram.java
+│   ├── LinkedListCycle.java
+│   ├── LinkedListCycleII.java
 │   ├── LongestCommonPrefix.java
 │   ├── LongestHappyPrefix.java
 │   ├── LongestPalindromicSubstring.java
@@ -171,6 +173,8 @@ DSA-Java/
 
 | LeetCode # | Problem | Approach | Time Complexity | Space Complexity |
 |---|---|---|---|---|
+| 141 | Linked List Cycle | Floyd's Cycle Detection (Fast & Slow Pointers) | O(n) | O(1) |
+| 142 | Linked List Cycle II | Floyd's Cycle Detection + Cycle Entry Identification | O(n) | O(1) |
 | 287 | Find the Duplicate Number | Floyd's Cycle Detection | O(n) | O(1) |
 
 ### 11. Mathematical Algorithms
@@ -289,6 +293,9 @@ DSA-Java/
 ### Linked Lists & Heaps
 - Linked List
 - Linked List Reversal
+- Linked List Cycle Detection
+- Cycle Entry Identification
+- Floyd's Tortoise and Hare Algorithm
 - Slow and Fast Pointers
 - Pointer Manipulation
 - In-place Pointer Manipulation
@@ -332,7 +339,7 @@ DSA-Java/
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | **57** |
+| Total Problems Solved | **59** |
 | Programming Language | Java |
 | Practice Platform | LeetCode |
 | Main Folder | Problems |
